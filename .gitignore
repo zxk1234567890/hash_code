@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE / local tools
+.idea/
+.vscode/
+.claude/
+*.iml
+
+# Data & training outputs (do not upload)
+data/
+checkpoints/
+checkpoints_distill/
+hinton_ckpt/
+logs/
+logs_distill/
+results.csv
+*.pth
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.pem
+
+# Optional: large local PDF (remove this line if you want to track the paper)
+# 1503.02531v1.pdf
